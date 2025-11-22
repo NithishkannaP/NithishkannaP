@@ -1,16 +1,18 @@
-## Hi there 👋
+👋 Hi, I'm **Nithish Kanna**
+🚀 *Full Stack Developer | ML Enthusiast*
 
-<!--
-**NithishkannaP/NithishkannaP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BE CSE - Final Year (2026)**  
+💡 Passionate about building real-world applications & solving problems using Machine Learning and Full Stack Development.
 
-Here are some ideas to get you started:
+  🧠 **Tech Stack & Skills**
+- **Languages:** Python, JavaScript, Java (Basic)
+- **Frontend:** React.js
+- **Backend:** Flask, REST APIs
+- **Database:** MySQL, SQL
+- **Tools & Others:** Git, GitHub, VS Code, Postman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  🤝 **Connect With Me**
+📧 **Email:** nithish.psnr@gmail.com  
+🔗 **LinkedIn:** https://www.linkedin.com/in/nithish-kanna-p-9267142b6  
+🐙 **GitHub:** https://github.com/NithishkannaP  
+💡 **LeetCode:** https://leetcode.com/u/nithish_kanna_20
